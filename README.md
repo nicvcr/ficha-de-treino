@@ -15,7 +15,8 @@ Aplicação interativa de periodização e acompanhamento de treinos baseada em 
 - **Divisão Inteligente A-B-C-D:** Volume e descanso otimizados para estímulo máximo de membros inferiores e superiores equilibrados.
 - **🏠 Versões 100% Adaptadas para Fazer em Casa:** Todos os exercícios contam com alternativas caseiras utilizando sofá, cadeira, mochila com livros, galões de água, mini band e toalha deslizante.
 - **🔀 Seletor de Ambiente (Academia / Em Casa / Ambos):** Alterne o modo de visualização com um clique para focar nos aparelhos ou nas adaptações domésticas.
-- **Checklist Interativo & Temporizador:** Acompanhamento de séries, cargas, RPE (Esforço Percebido) e descanso com salvamento automático.
+- **🏋️ Registro de Cargas por Exercício:** Campo interativo em cada exercício para anotar carga (`kg`, `kg/lado`, `placas`, `lb`, `elástico`), observações e histórico de progressão com salvamento automático (mantido mesmo ao limpar as séries da semana).
+- **Checklist Interativo & Temporizador:** Acompanhamento de séries, RPE (Esforço Percebido) e descanso com salvamento automático.
 - **Periodização Linear de 12 Semanas:** Bloco 1 (Adaptação & Acúmulo), Bloco 2 (Intensificação Metabólica) e Bloco 3 (Pico de Força & Tensão Mecânica).
 
 ---
